@@ -7,6 +7,6 @@
 - **조금 전 (Day 20)**: `Day20-20261125_Streamlit-세션·멀티페이지와-SQLite-CRUD·JOIN·바인딩.md`
   - 유형: 원리 설명형
   - 주제: SQLite `?` 파라미터 1칸 튜플 쉼표, `check(length(trim(내용)) > 0)`와 `IntegrityError`
-- **오래전 (Day 6)**: `Day6-20261104_조건문-구분·리스트의-한계(enumerate·pop)와-딕셔너리·집합.md`
+- **오래전 (Day 6)**: `Day06-20261104_조건문-구분·리스트의-한계(enumerate·pop)와-딕셔너리·집합.md`
   - 유형: 실행 결과 예측형
   - 주제: 독립 조건(`if` / `if`) vs 배타 조건(`if` – `elif`) 동작 차이
