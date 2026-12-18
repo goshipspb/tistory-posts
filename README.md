@@ -26,9 +26,22 @@ AX 풀스택 개발 국비교육을 받으며 배운 내용을 정리하는 공�
 tistory-posts/
 ├── til/        # 하루 수업 내용을 정리한 TIL (Day번호-날짜_주제.md)
 ├── review/     # 여러 날의 내용을 묶은 복습 글
-├── outputs/    # TIL을 시각화한 요약 이미지와 HTML
-└── .quiz-bot/  # 복습 퀴즈 출제 이력
+├── outputs/          # TIL을 시각화한 요약 이미지와 HTML
+├── daily-quiz-bot/   # 평일 아침 복습 퀴즈 (quiz-날짜.md + 출제 기록)
+└── weekly-quiz-bot/  # 토요일 주간 학습 회고 (review-날짜.md + 출제 기록)
 ```
+
+## 복습 퀴즈 봇
+
+TIL을 바탕으로 복습 문제를 자동으로 만들어 둡니다.
+
+| 폴더 | 언제 | 안에 있는 것 |
+| --- | --- | --- |
+| `daily-quiz-bot/` | 평일 아침 | `quiz-YYYYMMDD.md`: 문제 3개(오류 찾기 · 빈칸 · 직접 짜기)와 정답, 풀면서 나온 질문 · 헷갈린 점 정리 |
+| `weekly-quiz-bot/` | 토요일 아침 | `review-YYYYMMDD.md`: 한 주 요약, 이번 주 헷갈린 부분, 종합 문제 |
+
+- 각 폴더의 `quiz-history.md`에 어떤 문제를 냈는지 한 줄씩 기록하고, 최근에 낸 개념은 피해서 출제합니다.
+- 문제는 수업 코드를 외우지 않아도 풀 수 있게 개념 중심으로 새로 구성합니다.
 
 ## TIL 구성
 
@@ -45,4 +58,6 @@ tistory-posts/
 - [티스토리 블로그](https://anao.tistory.com/)
 - [TIL 전체 목록](til/)
 - [복습 글](review/)
+- [아침 복습 퀴즈](daily-quiz-bot/)
+- [주간 학습 회고](weekly-quiz-bot/)
 - [Day28 CSS Flex · Position 요약 자료](outputs/Day28_20261207/)
