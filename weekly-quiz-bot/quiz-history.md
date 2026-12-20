@@ -4,3 +4,4 @@
 
 | 날짜 | 범위 | 종합 문제 | 반영한 헷갈린 부분 |
 |---|---|---|---|
+| 2026-12-19 | Day33~Day37 | 카페 메뉴 탭 만들기 (classList remove/add·localStorage·filter·createElement·forEach 이벤트) | onchange 괄호, toggle로 하나만 선택 |
