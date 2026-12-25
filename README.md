@@ -26,7 +26,6 @@ AX 풀스택 개발 국비교육을 받으며 배운 내용을 정리하는 공�
 tistory-posts/
 ├── til/              # 하루 수업 내용을 정리한 TIL (Day번호-날짜_주제.md)
 ├── review/           # 여러 날의 내용을 묶은 복습 글
-├── outputs/          # TIL을 시각화한 요약 이미지와 HTML
 ├── daily-quiz-bot/   # 평일 아침 복습 퀴즈 (quiz-날짜.md + 출제 기록)
 └── weekly-quiz-bot/  # 토요일 주간 학습 회고 (review-날짜.md + 출제 기록)
 ```
@@ -60,4 +59,3 @@ TIL을 바탕으로 복습 문제를 자동으로 만들어 둡니다.
 - [복습 글](review/)
 - [아침 복습 퀴즈](daily-quiz-bot/)
 - [주간 학습 회고](weekly-quiz-bot/)
-- [Day28 CSS Flex · Position 요약 자료](outputs/Day28_20261207/)
